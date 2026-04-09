@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <main class="app">
+
+        <section class="weather-card">
+
+            <header>
+                <h1>Weather App</h1>
+            </header>
+
+            <div class="controls">
+
+                <input
+                id="cityInput"
+                class="input"
+                type="text"
+                placeholder="Введіть місто"
+                >
+
+                <button id="searchBtn" class="btn">Пошук</button>
+
+                <button id="geoBtn" class="btn">📍</button>
+
+                <button id="themeBtn" class="btn">🌙</button>
+
+            </div>
+
+        <section id="weatherResult">
+            <p>Введіть місто</p>
+        </section>
+
+        <section id="forecast" class="forecast"></section>
+
+        </section>
+
+    </main>
+    
+
+    <script src ="./js/script.js"></script>
+</body>
+</html>

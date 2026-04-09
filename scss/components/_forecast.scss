@@ -1,0 +1,17 @@
+.forecast{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+.forecast-day{
+    padding: 10px;
+    border-radius: 10px;
+    min-width: 90px;
+    background: rgba(0,0,0,0.05);
+}
+
+body.dark.forecast-day{
+    background: rgba(255,255,255,0.1);
+}

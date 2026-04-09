@@ -1,0 +1,10 @@
+@use "../base/variables" as v;
+
+.btn{
+    padding: 10px;
+    border: none;
+    border-radius: v.$radius;
+    background: v.$primary;
+    color: #fff;
+    cursor: pointer;
+}

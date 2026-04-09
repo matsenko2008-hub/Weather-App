@@ -1,0 +1,11 @@
+:root {
+    --bg:liner-gradient(135deg,#4facfe,#00f2fe);
+    --card:#ffffff;
+    --text:#333;
+}
+
+body:dark{
+    --bg:liner-gradient(135deg,#141e30,#243b55);
+    --card:#1e1e1e;
+    --text:#ffffff;
+}
